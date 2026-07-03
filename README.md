@@ -20,6 +20,19 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Waitlist setup
+
+The landing page posts submissions to `/api/waitlist`, which stores entries in Firebase Realtime Database.
+
+Set these environment variables before running the app:
+
+- `FIREBASE_PROJECT_ID`
+- `FIREBASE_CLIENT_EMAIL`
+- `FIREBASE_PRIVATE_KEY`
+- `FIREBASE_DATABASE_URL`
+
+The private key should keep escaped newlines if you place it in `.env.local`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
